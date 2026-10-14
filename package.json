@@ -2,11 +2,11 @@
   "name": "ibex-vehicle-restoration",
   "version": "0.1.0-phase1",
   "private": true,
-  "description": "IBEX VEHICLE RESTORATION (PRIVATE) LIMITED — enterprise website foundation",
+  "description": "IBEX VEHICLE RESTORATION (PRIVATE) LIMITED \u2014 enterprise website foundation",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
   },
